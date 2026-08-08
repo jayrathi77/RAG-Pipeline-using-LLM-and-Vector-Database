@@ -1,0 +1,183 @@
+/* =========================
+   GLOBAL
+   ========================= */
+
+.stApp {
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(99, 102, 241, 0.12),
+            transparent 35%
+        ),
+        #0b0f19;
+    color: #f8fafc;
+}
+
+
+/* =========================
+   HEADER
+   ========================= */
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 24px 0 30px 0;
+}
+
+.hero-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    background: rgba(99, 102, 241, 0.18);
+    border: 1px solid rgba(129, 140, 248, 0.3);
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.hero p {
+    margin: 5px 0 0 0;
+    color: #94a3b8;
+}
+
+
+/* =========================
+   SIDEBAR
+   ========================= */
+
+section[data-testid="stSidebar"] {
+    background: #080c14;
+    border-right: 1px solid #1e293b;
+}
+
+.sidebar-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.status-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    border-radius: 14px;
+    background: #111827;
+    border: 1px solid #1e293b;
+}
+
+.status-card span {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #22c55e;
+    box-shadow: 0 0 12px #22c55e;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tech-stack span {
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: #111827;
+    border: 1px solid #1e293b;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+
+/* =========================
+   CHAT
+   ========================= */
+
+.user-message,
+.assistant-message {
+    max-width: 850px;
+    padding: 18px 20px;
+    margin: 16px auto;
+    border-radius: 18px;
+    line-height: 1.7;
+}
+
+.user-message {
+    background: #1e293b;
+    border: 1px solid #334155;
+}
+
+.assistant-message {
+    background: #111827;
+    border: 1px solid #243044;
+}
+
+.message-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #818cf8;
+    margin-bottom: 7px;
+}
+
+
+/* =========================
+   SOURCES
+   ========================= */
+
+.source-card {
+    padding: 14px;
+    margin: 8px 0;
+    border-radius: 12px;
+    background: #0f172a;
+    border: 1px solid #1e293b;
+}
+
+.source-card strong {
+    color: #818cf8;
+}
+
+.source-card p {
+    color: #cbd5e1;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   INPUT
+   ========================= */
+
+[data-testid="stChatInput"] {
+    border-color: #334155;
+}
+
+[data-testid="stChatInput"] textarea {
+    background: #111827 !important;
+    color: #f8fafc !important;
+}
+
+
+/* =========================
+   METRICS
+   ========================= */
+
+[data-testid="stMetric"] {
+    background: #111827;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #1e293b;
+}
